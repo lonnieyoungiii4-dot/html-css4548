@@ -3,7 +3,14 @@
 <head>
   <title>Sign-up Form</title>
 </head>
+  <style>
+    
+  </style>
   <body>
+<div class="image-sidebar">
+	<img class="image-sidebar"src="https://raw.githubusercontent.com/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/odin-lined.png" alt="ODIN logo" />
+<p class="credit-image">Photo on Unsplash by Bradley Jaspper Ybanez
+</div>
     <h1>Sign-up Form</h1>
     <p>This is not a a real online service. You know you need something like this in your life to help you realize your deepest dreams.
     Sign up now to get started.</p>
@@ -11,10 +18,19 @@
     <p>Let's do this!</p>
 
     <form>
-      <label for="fName">First Name</label><br>
-      <input type="text" />
-      <label for="lName">Last Name</label><br>
-      <input type="text" />
+      <label for="fName" name="fName">First Name</label><br>
+      <input type="text" id="fName" />
+      <label for="lName" name="lName">Last Name</label><br>
+      <input type="text" id="lName" />
+      <label for="Email" name="emailaddress">E-mail</label><br>
+      <input type="text id="emailaddress" />
+      <label for="pNumber" name="phonenum">Phone Number</label><br>
+      <input type="text" id="phonenum" />
+      <label for="password" name="password">Password</label><br>
+      <input type="password" id="password" />
+      <label for="password" id="password">Confirm Password</label><br>
+      <input type="password" />
+      <button>Create Account</button>
     </form>
   </body>
 </html>
