@@ -6,10 +6,15 @@ button {
   margin: auto;
   padding: 1em;
 }
+
+p {
+  font-family: "Roboto";
+}
 .contact-inform {
   background-color: #E5E7EB;
   padding: 0.5em;
   margin: auto;
+  font-family: "Roboto";
 }
 input {
   border: 1px solid #E5E7EB;
