@@ -1,6 +1,13 @@
 button {
   background-color: #596D48;
 }
-.contact-info {
+.contact-form-signup {
+  display: flex;
+  margin: auto;
+  padding: 1em;
+}
+.contact-inform {
   background-color: #E5E7EB;
+  padding: 0.5em;
+  margin: auto;
 }
